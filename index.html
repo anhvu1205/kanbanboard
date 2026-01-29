@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Todo List</h1>
+        <div>
+            <input type="text" id="todoInput" placeholder="Nhập việc cần làm...." />
+            <button id="addBtn">Thêm</button>
+        </div>
+        <div class="kanban-board">
+            <div class="column" id="todo" ondrop="drop(event)" ondragover="allowDrop(event)">
+                <h2>Todo</h2>
+                <ul id="todoList"></ul>
+            </div>
+            <div class="column" id="inProgress" ondrop="drop(event)" ondragover="allowDrop(event)">
+                <h2>In Progress</h2>
+                <ul id="inProgressList"></ul>
+            </div>
+            <div class="column" id="done" ondrop="drop(event)" ondragover="allowDrop(event)">
+                <h2>Done</h2>
+                <ul id="doneList"></ul>
+            </div>
+        </div>
+    </div>
+    <script src="draganddrop.js"></script>
+</body>
+</html>
